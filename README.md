@@ -23,7 +23,7 @@ filter by business model; search by name.
 
 | file | what it is |
 |---|---|
-| `companies.csv` | source of truth — 462 companies (458 on the map). Edit this. |
+| `companies.csv` | source of truth — 475 companies (471 on the map). Edit this. |
 | `build_map.py` | generator: design tokens + layout + ordering |
 | `index.html` | the public site, served by GitHub Pages (generated — don't hand-edit) |
 | `brand.md` | type, colour, corners, voice — the design source of truth |
@@ -58,7 +58,8 @@ Layout knobs worth knowing:
 
 ## Data model
 
-`name, tier, bucket, domain, hq, description, source, notes, logo_file, logo_status, model, cluster, status, funding, lead_investor`
+`name, tier, bucket, domain, hq, description, source, notes, logo_file, logo_status, model, cluster, status, funding, lead_investor, service_lines`
+- `service_lines` — robotics service lines a company sells into (e.g. `floor care; inventory scanning`), searchable on the page.
 
 - `funding` / `lead_investor` — **only filled where a public source was found.**
   Blank means not researched or not public, never a guess. 60 of 399 are filled.
@@ -86,7 +87,7 @@ Layout knobs worth knowing:
 
 ## Structure
 
-5 tiers, 39 buckets, 458 companies on the map (462 in the CSV; 4 held back as unverified).
+5 tiers, 40 buckets, 471 companies on the map (475 in the CSV; 4 held back as unverified).
 
 By cluster: 55 Bay Area, 37 Boston, 26 Zurich. 27 companies are owned by a larger company.
 

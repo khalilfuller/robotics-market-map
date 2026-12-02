@@ -1,10 +1,10 @@
-# Where we left off — 6 Nov 2026
+# Where we left off — 2 Dec 2026
 
 **Live site:** https://khalilfuller.github.io/robotics-market-map/
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-458 companies on the map, 462 in `companies.csv`, 5 tiers, 39 categories.
+471 companies on the map, 475 in `companies.csv`, 5 tiers, 40 categories.
 
 ## 2 Dec 2026: edits
 
@@ -50,6 +50,14 @@ Added 4:
 - Motherboard Labs: Fleet Ops & Remote Operations
 - NorBot: Robot Operators & RaaS
 - Helsing: Defense & Aerospace
+
+## 2 Dec 2026 — service lines
+
+New `service_lines` column (plain-English names, `; `-separated) tags the vendors behind each of the
+25 robotics service lines in the Robotics Services doc. Search matches it, and the company card shows it.
+13 companies added to cover gaps: Nilfisk, Badger Technologies, Zebra Robotics Automation, OTTO Motors,
+Fox Robotics, Husqvarna, Meiko, Fizyr, AMP Robotics, Glacier, HP SitePrint, Maximo, Terabase Energy.
+New vertical category: Recycling & Waste (AMP, Glacier).
 
 ## 6 Nov 2026 — channel and service layer
 
