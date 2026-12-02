@@ -4,7 +4,15 @@
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-456 companies on the map, 460 in `companies.csv`, 5 tiers, 39 categories.
+458 companies on the map, 462 in `companies.csv`, 5 tiers, 39 categories.
+
+## 2 Dec 2026: edits
+
+- Added Somana (somana.tech): Robot Operators & RaaS, pre-launch
+- Added Aonics (aonics.ai): Energy & Solar, solar O&M robots as a service
+- Mantle: domain found, mantlemachines.com
+- Intuition.dev: confirmed as a robot deployer, moved to Humanoids & Quadrupeds
+- Genesis AI: moved from Simulation to Humanoids & Quadrupeds (builds the Eno robot end to end); $500M Series A at $3.5B, domain now genesis.ai
 
 ## Weekly sweep 2026-11-20
 
@@ -91,9 +99,9 @@ python3 -I build_map.py --artifact   # map.artifact.html — then publish this o
 
 **Data gaps**
 - 4 unverified, excluded from the map: TempoWorks, MWbotics, Workwise Robotics, Hexagon Robotics
-- 2 ambiguous, on the map but unconfirmed: AgRobotics, Intuition.dev
+- 1 ambiguous, on the map but unconfirmed: AgRobotics
 - No domain, after a full sweep: AMI (ami.inc is an unrelated Japanese medtech firm),
-  Mantle, Cortex AI, Moving Atoms, Synapse Semiconductor, Libra Robotics, Manifold,
+  Cortex AI, Moving Atoms, Synapse Semiconductor, Libra Robotics, Manifold,
   Deploy, and Project Prometheus (deliberately stealth, no public site)
 - Lux and Eclipse sites only exposed partial portfolios — more to pull
 
