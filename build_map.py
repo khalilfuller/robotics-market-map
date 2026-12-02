@@ -70,7 +70,7 @@ BUCKET_ORDER = [
     "Construction", "Energy & Solar", "Agriculture & Landscaping",
     "Warehouse & Logistics", "Last-Mile & Delivery", "Manufacturing & Fabrication",
     "Contract Manufacturing",
-    "Data Centers", "Inspection & Infrastructure", "Marine & Subsea",
+    "Data Centers", "Inspection & Infrastructure", "Marine & Subsea", "Recycling & Waste",
     "Food & Hospitality", "Healthcare & Life Sciences",
     "Facilities, Retail & Security", "Consumer & Home", "Defense & Aerospace",
     "Robot Operators & RaaS", "Deployment & Field Service", "Distribution & Dealer Channels",
@@ -99,6 +99,8 @@ FOOTNOTES = {
         "Platforms sold for others to build on. Companies operating warehouse fleets are under Warehouse & Logistics.",
     "Consumer & Home":
         "Consumer products on sale today. Home humanoids still in development are under Humanoids & Quadrupeds.",
+    "Recycling & Waste":
+        "Sorting robots and automated facilities for recyclables and waste.",
     "Marine & Subsea":
         "Commercial marine work. Naval and armed maritime autonomy is under Defense & Aerospace.",
     "Metal & Fabrication":
@@ -141,7 +143,7 @@ for r in rows:
 data = {r["name"]: {"b": r["bucket"], "t": r["tier"], "m": r.get("model", ""),
                     "h": r["hq"], "d": r["description"], "u": r["domain"],
                     "s": r.get("status", "active"), "f": r.get("funding", ""),
-                    "i": r.get("lead_investor", "")}
+                    "i": r.get("lead_investor", ""), "l": r.get("service_lines", "")}
         for r in rows}
 
 tok = "\n".join(f"  {k}: {v};" for k, v in TOKENS.items())
@@ -358,7 +360,7 @@ const $ = id => document.getElementById(id);
 // search across name, category and blurb -- people type concepts, not names
 const BLOB = {{}};
 for (const [n, d] of Object.entries(DATA)) {{
-  BLOB[n.toLowerCase()] = (n + ' ' + d.b + ' ' + d.t + ' ' + (d.d || '') + ' ' + (d.h || '')).toLowerCase();
+  BLOB[n.toLowerCase()] = (n + ' ' + d.b + ' ' + d.t + ' ' + (d.d || '') + ' ' + (d.h || '') + ' ' + (d.l || '')).toLowerCase();
 }}
 const panel=$('panel'), q=$('q'), countEl=$('count'), closeBtn=$('closeBtn'),
       pname=$('pname'), pmeta=$('pmeta'), pbadge=$('pbadge'), pfund=$('pfund'),
@@ -368,7 +370,7 @@ let model='all';
 function show(name){{
   const d=DATA[name]; if(!d) return;
   pname.textContent=name;
-  pmeta.innerHTML=[d.t+' &middot; '+d.b, d.h, d.s&&d.s!=='active'?d.s:''].filter(Boolean).join('<br>');
+  pmeta.innerHTML=[d.t+' &middot; '+d.b, d.h, d.s&&d.s!=='active'?d.s:'', d.l?'Service lines: '+d.l:''].filter(Boolean).join('<br>');
   const showModel = SHOW_MODEL;
   pbadge.textContent=showModel?(d.m||''):'';
   pbadge.style.display=(showModel&&d.m)?'inline-block':'none';
