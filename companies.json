@@ -14,7 +14,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "$600M at $5.6B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Skild AI",
@@ -31,7 +32,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "~$1.4B at >$14B",
-    "lead_investor": "SoftBank led the earlier round"
+    "lead_investor": "SoftBank led the earlier round",
+    "service_lines": ""
   },
   {
     "name": "Generalist",
@@ -48,7 +50,8 @@
     "cluster": "Bay Area; Boston",
     "status": "active",
     "funding": "~$200M at ~$3B",
-    "lead_investor": "8VC"
+    "lead_investor": "8VC",
+    "service_lines": ""
   },
   {
     "name": "Field AI",
@@ -65,7 +68,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Flexion Robotics",
@@ -82,7 +86,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Gemini Robotics",
@@ -99,7 +104,8 @@
     "cluster": "",
     "status": "part of Google DeepMind",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Qwen",
@@ -116,7 +122,8 @@
     "cluster": "",
     "status": "part of Alibaba",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Eka Robotics",
@@ -133,7 +140,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "$150M Series A at $1.45B",
-    "lead_investor": "a16z and F-Prime"
+    "lead_investor": "a16z and F-Prime",
+    "service_lines": ""
   },
   {
     "name": "RLWRLD",
@@ -150,7 +158,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "World Labs",
@@ -167,7 +176,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Odyssey",
@@ -184,7 +194,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "General Intuition",
@@ -201,7 +212,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$320M at $2.3B, reportedly raising at $6B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "AMI",
@@ -218,7 +230,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$1.03B seed at ~$3.5B",
-    "lead_investor": "Cathay Innovation, Greycroft, Bezos Expeditions"
+    "lead_investor": "Cathay Innovation, Greycroft, Bezos Expeditions",
+    "service_lines": ""
   },
   {
     "name": "Dream Labs",
@@ -235,7 +248,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$90M seed",
-    "lead_investor": "B Capital and Kindred"
+    "lead_investor": "B Capital and Kindred",
+    "service_lines": ""
   },
   {
     "name": "Embo",
@@ -252,7 +266,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Veeda AI",
@@ -269,7 +284,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "NVIDIA",
@@ -286,7 +302,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "MuJoCo",
@@ -303,7 +320,8 @@
     "cluster": "",
     "status": "part of Google DeepMind",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Vsim",
@@ -320,7 +338,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$21.5M seed",
-    "lead_investor": "EQT Ventures"
+    "lead_investor": "EQT Ventures",
+    "service_lines": ""
   },
   {
     "name": "Genesis AI",
@@ -337,7 +356,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Mecka",
@@ -354,7 +374,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "micro1",
@@ -371,7 +392,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Scale AI",
@@ -388,7 +410,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "XDOF",
@@ -405,7 +428,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "MolmoSpaces",
@@ -422,7 +446,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RoboArena",
@@ -439,7 +464,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RoboLab",
@@ -456,7 +482,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ROS / Open Robotics",
@@ -473,7 +500,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Foxglove",
@@ -490,7 +518,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Rerun",
@@ -507,7 +536,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Roboto",
@@ -524,7 +554,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ReSim",
@@ -541,7 +572,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Labelbox",
@@ -558,7 +590,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Voxel51",
@@ -575,7 +608,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Reactor",
@@ -592,7 +626,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$74M total",
-    "lead_investor": "Lightspeed, with NVIDIA and Sapphire"
+    "lead_investor": "Lightspeed, with NVIDIA and Sapphire",
+    "service_lines": ""
   },
   {
     "name": "Antioch",
@@ -609,7 +644,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$32M Series A",
-    "lead_investor": "Greylock"
+    "lead_investor": "Greylock",
+    "service_lines": ""
   },
   {
     "name": "Cardinal Robotics",
@@ -626,7 +662,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$800M+ financing facility (claimed)",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "OpenMind",
@@ -643,7 +680,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bucket Robotics",
@@ -660,7 +698,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Intrinsic",
@@ -677,7 +716,8 @@
     "cluster": "Bay Area",
     "status": "part of Alphabet",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Formant",
@@ -694,7 +734,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "InOrbit",
@@ -711,7 +752,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "dConstruct",
@@ -728,7 +770,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$125M Series A",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ouster",
@@ -745,7 +788,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RealSense",
@@ -762,7 +806,8 @@
     "cluster": "Bay Area",
     "status": "part of Intel (spun out)",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "1X",
@@ -779,7 +824,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "reportedly valued near $10B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Figure",
@@ -796,7 +842,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": ">$1B Series C at $39B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Apptronik",
@@ -813,7 +860,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$935M+ Series A at ~$5B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Agility Robotics",
@@ -830,7 +878,8 @@
     "cluster": "",
     "status": "active",
     "funding": "SPAC targeting ~$2.5B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "humanoid tote handling"
   },
   {
     "name": "Tesla",
@@ -847,7 +896,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Boston Dynamics",
@@ -864,7 +914,8 @@
     "cluster": "Boston",
     "status": "part of Hyundai",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "ground inspection"
   },
   {
     "name": "Unitree",
@@ -881,7 +932,8 @@
     "cluster": "",
     "status": "active",
     "funding": "STAR Market IPO at ~$6.2B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "AgiBot",
@@ -898,7 +950,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Galbot",
@@ -915,7 +968,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Sunday Robotics",
@@ -932,7 +986,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Neura Robotics",
@@ -949,7 +1004,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ANYbotics",
@@ -966,7 +1022,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "ground inspection"
   },
   {
     "name": "The Bot Company",
@@ -983,7 +1040,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Weave Robotics",
@@ -1000,7 +1058,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ABB",
@@ -1017,7 +1076,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "cobot cells"
   },
   {
     "name": "FANUC",
@@ -1034,7 +1094,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "cobot cells"
   },
   {
     "name": "KUKA",
@@ -1051,7 +1112,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Yaskawa",
@@ -1068,7 +1130,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "dishwashing"
   },
   {
     "name": "Universal Robots",
@@ -1085,7 +1148,8 @@
     "cluster": "",
     "status": "part of Teradyne",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "cobot cells"
   },
   {
     "name": "Standard Bots",
@@ -1102,7 +1166,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Flexiv",
@@ -1119,7 +1184,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "LeRobot",
@@ -1136,7 +1202,8 @@
     "cluster": "",
     "status": "part of Hugging Face",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Cobot",
@@ -1153,7 +1220,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Mytra",
@@ -1170,7 +1238,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Locus Robotics",
@@ -1187,7 +1256,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "warehouse AMRs"
   },
   {
     "name": "FAULHABER",
@@ -1204,7 +1274,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "maxon",
@@ -1221,7 +1292,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ROBOTIS",
@@ -1238,7 +1310,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "DAMIAO",
@@ -1255,7 +1328,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "LeaderDrive",
@@ -1272,7 +1346,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Westmag",
@@ -1289,7 +1364,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$11M seed",
-    "lead_investor": "a16z"
+    "lead_investor": "a16z",
+    "service_lines": ""
   },
   {
     "name": "Shadow Robot",
@@ -1306,7 +1382,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "PSYONIC",
@@ -1323,7 +1400,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Sharpa",
@@ -1340,7 +1418,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Wuji Technology",
@@ -1357,7 +1436,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Built Robotics",
@@ -1374,7 +1454,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bedrock Robotics",
@@ -1391,7 +1472,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Dusty Robotics",
@@ -1408,7 +1490,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "construction layout"
   },
   {
     "name": "Civ Robotics",
@@ -1425,7 +1508,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "construction layout"
   },
   {
     "name": "Monumental",
@@ -1442,7 +1526,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Sitegeist Robotics",
@@ -1459,7 +1544,8 @@
     "cluster": "",
     "status": "active",
     "funding": "EUR4M pre-seed",
-    "lead_investor": "b2venture and OpenOcean"
+    "lead_investor": "b2venture and OpenOcean",
+    "service_lines": ""
   },
   {
     "name": "TempoWorks",
@@ -1476,7 +1562,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Renovate Robotics",
@@ -1493,7 +1580,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Skyline Robotics",
@@ -1510,7 +1598,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "window and facade cleaning"
   },
   {
     "name": "Watney Robotics",
@@ -1527,7 +1616,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$80M Series A",
-    "lead_investor": "earlier seed from Conviction, Abstract and A*"
+    "lead_investor": "earlier seed from Conviction, Abstract and A*",
+    "service_lines": ""
   },
   {
     "name": "Exclaim Robotics",
@@ -1544,7 +1634,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$4.95M pre-seed",
-    "lead_investor": "Founderful and Playfair"
+    "lead_investor": "Founderful and Playfair",
+    "service_lines": ""
   },
   {
     "name": "Cosmic Robotics",
@@ -1561,7 +1652,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$4M pre-seed",
-    "lead_investor": "Giant Ventures"
+    "lead_investor": "Giant Ventures",
+    "service_lines": ""
   },
   {
     "name": "Gritt",
@@ -1578,7 +1670,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$26M Series A, ~$32M total",
-    "lead_investor": "Obvious Ventures"
+    "lead_investor": "Obvious Ventures",
+    "service_lines": ""
   },
   {
     "name": "Luminous Robotics",
@@ -1595,7 +1688,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "AU$32.3M ARENA award",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "BotCrew",
@@ -1612,7 +1706,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$16M Series A",
-    "lead_investor": "BlackRock and Fin Capital"
+    "lead_investor": "BlackRock and Fin Capital",
+    "service_lines": ""
   },
   {
     "name": "RoboForce",
@@ -1629,7 +1724,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$15M total",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Aerones",
@@ -1646,7 +1742,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Gecko Robotics",
@@ -1663,7 +1760,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "ground inspection"
   },
   {
     "name": "RedZone Robotics",
@@ -1680,7 +1778,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "sewer and pipe inspection"
   },
   {
     "name": "Corvus Robotics",
@@ -1697,7 +1796,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Skydio",
@@ -1714,7 +1814,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "drone security and inspection"
   },
   {
     "name": "Lucid Bots",
@@ -1731,7 +1832,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Burro",
@@ -1748,7 +1850,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "field robotics"
   },
   {
     "name": "Agtonomy",
@@ -1765,7 +1868,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bonsai Robotics",
@@ -1782,7 +1886,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Electric Sheep",
@@ -1799,7 +1904,8 @@
     "cluster": "",
     "status": "part of Oso Electric Equipment",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "mowing and grounds"
   },
   {
     "name": "Oso Robotics",
@@ -1816,7 +1922,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Scythe Robotics",
@@ -1833,7 +1940,8 @@
     "cluster": "",
     "status": "part of ASI",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "mowing and grounds"
   },
   {
     "name": "ASI (Autonomous Solutions)",
@@ -1850,7 +1958,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "mowing and grounds"
   },
   {
     "name": "Nimble Robotics",
@@ -1867,7 +1976,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "~$221M total, $106M Series C at $1B",
-    "lead_investor": "FedEx"
+    "lead_investor": "FedEx",
+    "service_lines": ""
   },
   {
     "name": "Dexterity",
@@ -1884,7 +1994,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "$95M at $1.65B",
-    "lead_investor": "Lightspeed and Sumitomo"
+    "lead_investor": "Lightspeed and Sumitomo",
+    "service_lines": ""
   },
   {
     "name": "Ambi Robotics",
@@ -1901,7 +2012,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Robust AI",
@@ -1918,7 +2030,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Azalea Robotics",
@@ -1935,7 +2048,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Gatik",
@@ -1952,7 +2066,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Waymo",
@@ -1969,7 +2084,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Zoox",
@@ -1986,7 +2102,8 @@
     "cluster": "Bay Area",
     "status": "part of Amazon",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Plus AI",
@@ -2003,7 +2120,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Serve Robotics",
@@ -2020,7 +2138,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "sidewalk delivery"
   },
   {
     "name": "Starship Technologies",
@@ -2037,7 +2156,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "sidewalk delivery"
   },
   {
     "name": "Cartken",
@@ -2054,7 +2174,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Zipline",
@@ -2071,7 +2192,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Reliable Robotics",
@@ -2088,7 +2210,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Path Robotics",
@@ -2105,7 +2228,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "GrayMatter Robotics",
@@ -2122,7 +2246,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Hadrian",
@@ -2139,7 +2264,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Re:Build Manufacturing",
@@ -2156,7 +2282,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "1872",
@@ -2173,7 +2300,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Tutor Intelligence",
@@ -2190,7 +2318,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Atoms",
@@ -2207,7 +2336,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$1.7B",
-    "lead_investor": "a16z"
+    "lead_investor": "a16z",
+    "service_lines": ""
   },
   {
     "name": "Mind Robotics",
@@ -2224,7 +2354,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$400M, >$1B total at ~$3.4B",
-    "lead_investor": "Kleiner Perkins"
+    "lead_investor": "Kleiner Perkins",
+    "service_lines": ""
   },
   {
     "name": "Foundry Robotics",
@@ -2241,7 +2372,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Matter",
@@ -2258,7 +2390,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Arda Industries",
@@ -2275,7 +2408,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Maven Robotics",
@@ -2292,7 +2426,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$100M Series A",
-    "lead_investor": "RoboStrategy and LocalGlobe"
+    "lead_investor": "RoboStrategy and LocalGlobe",
+    "service_lines": ""
   },
   {
     "name": "Rhoda",
@@ -2309,7 +2444,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Walden Robotics",
@@ -2326,7 +2462,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "$300M seed at $1.1B",
-    "lead_investor": "Toyota and Deviation Capital"
+    "lead_investor": "Toyota and Deviation Capital",
+    "service_lines": ""
   },
   {
     "name": "MWbotics",
@@ -2343,7 +2480,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Dyna Robotics",
@@ -2360,7 +2498,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "$120M Series A at >$600M, ~$144M total",
-    "lead_investor": "CRV, First Round and RoboStrategy"
+    "lead_investor": "CRV, First Round and RoboStrategy",
+    "service_lines": ""
   },
   {
     "name": "Chef Robotics",
@@ -2377,7 +2516,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "kitchen automation"
   },
   {
     "name": "Bear Robotics",
@@ -2394,7 +2534,8 @@
     "cluster": "Bay Area",
     "status": "part of LG Electronics",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "indoor delivery"
   },
   {
     "name": "Matic Robots",
@@ -2411,7 +2552,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Knightscope",
@@ -2428,7 +2570,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "security patrol"
   },
   {
     "name": "Simbe Robotics",
@@ -2445,7 +2588,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "inventory scanning"
   },
   {
     "name": "Scout AI",
@@ -2462,7 +2606,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Trener Robotics",
@@ -2479,7 +2624,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "HowToRobot",
@@ -2496,7 +2642,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Vention",
@@ -2513,7 +2660,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RoboStore",
@@ -2530,7 +2678,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Roboworx",
@@ -2547,7 +2696,8 @@
     "cluster": "",
     "status": "part of ARO",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Mantle",
@@ -2564,7 +2714,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Workwise Robotics",
@@ -2581,7 +2732,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Formic",
@@ -2598,7 +2750,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$52M+ Series A",
-    "lead_investor": "Lux Capital, then Blackhorn"
+    "lead_investor": "Lux Capital, then Blackhorn",
+    "service_lines": "cobot cells"
   },
   {
     "name": "Ultra",
@@ -2615,7 +2768,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$62M total, $50M Series A",
-    "lead_investor": "Framework Ventures"
+    "lead_investor": "Framework Ventures",
+    "service_lines": ""
   },
   {
     "name": "RobCo",
@@ -2632,7 +2786,8 @@
     "cluster": "",
     "status": "active",
     "funding": "EUR85M Series C at >$1B",
-    "lead_investor": "Lightspeed and Lingotto"
+    "lead_investor": "Lightspeed and Lingotto",
+    "service_lines": ""
   },
   {
     "name": "Koop Insurance",
@@ -2649,7 +2804,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Risklytics",
@@ -2666,7 +2822,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Autonomy Insurance",
@@ -2683,7 +2840,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Y-Risk",
@@ -2700,7 +2858,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Qviro",
@@ -2717,7 +2876,8 @@
     "cluster": "",
     "status": "part of GlobalSpec",
     "funding": "EUR1M seed",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Extend Robotics",
@@ -2734,7 +2894,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Logibot",
@@ -2751,7 +2912,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "FORT Robotics",
@@ -2768,7 +2930,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$60.5M total",
-    "lead_investor": "Tiger Global"
+    "lead_investor": "Tiger Global",
+    "service_lines": ""
   },
   {
     "name": "Pilz",
@@ -2785,7 +2948,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "UL Solutions",
@@ -2802,7 +2966,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Pivot Robotics",
@@ -2819,7 +2984,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Origin",
@@ -2836,7 +3002,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Actor",
@@ -2853,7 +3020,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Almond Robotics",
@@ -2870,7 +3038,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "CloudChef",
@@ -2887,7 +3056,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "robot.com",
@@ -2904,7 +3074,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "General Instinct",
@@ -2921,7 +3092,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Deft Robotics",
@@ -2938,7 +3110,8 @@
     "cluster": "",
     "status": "active",
     "funding": "seed, undisclosed",
-    "lead_investor": "Rainfall Ventures and SpringCamp"
+    "lead_investor": "Rainfall Ventures and SpringCamp",
+    "service_lines": ""
   },
   {
     "name": "Frontier Machines",
@@ -2955,7 +3128,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Argon Robotics",
@@ -2972,7 +3146,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Yondu",
@@ -2989,7 +3164,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Omakase Robotics",
@@ -3006,7 +3182,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Dream Machines",
@@ -3023,7 +3200,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "AgRobotics",
@@ -3040,7 +3218,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Intuition.dev",
@@ -3057,7 +3236,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Verity",
@@ -3074,7 +3254,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Gravis Robotics",
@@ -3091,7 +3272,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "$200M",
-    "lead_investor": "SoftBank"
+    "lead_investor": "SoftBank",
+    "service_lines": ""
   },
   {
     "name": "RAI Institute",
@@ -3108,7 +3290,8 @@
     "cluster": "Zurich; Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "mimic",
@@ -3125,7 +3308,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "BOTA Systems",
@@ -3142,7 +3326,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Forgis",
@@ -3159,7 +3344,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Duatic",
@@ -3176,7 +3362,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RIVR",
@@ -3193,7 +3380,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bubble Robotics",
@@ -3210,7 +3398,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "$5M pre-seed",
-    "lead_investor": "Episode 1, Asterion, Norrsken Evolve"
+    "lead_investor": "Episode 1, Asterion, Norrsken Evolve",
+    "service_lines": ""
   },
   {
     "name": "Sevensense Robotics",
@@ -3227,7 +3416,8 @@
     "cluster": "Zurich",
     "status": "part of ABB",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Voliro",
@@ -3244,7 +3434,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Embotech",
@@ -3261,7 +3452,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Nautica Technologies",
@@ -3278,7 +3470,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "$4M seed",
-    "lead_investor": "b2venture"
+    "lead_investor": "b2venture",
+    "service_lines": ""
   },
   {
     "name": "Flink Robotics",
@@ -3295,7 +3488,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "CHF 150k Venture Kick",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Disney Research",
@@ -3312,7 +3506,8 @@
     "cluster": "Zurich",
     "status": "part of Disney",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Tethys Robotics",
@@ -3329,7 +3524,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Auterion",
@@ -3346,7 +3542,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "April Robotics",
@@ -3363,7 +3560,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "microagi",
@@ -3380,7 +3578,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Loki Robotics",
@@ -3397,7 +3596,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "$1.6M pre-seed",
-    "lead_investor": "byFounders"
+    "lead_investor": "byFounders",
+    "service_lines": ""
   },
   {
     "name": "Hexagon Robotics",
@@ -3414,7 +3614,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Wingtra",
@@ -3431,7 +3632,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ascento",
@@ -3448,7 +3650,8 @@
     "cluster": "Zurich",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Amazon Robotics",
@@ -3465,7 +3668,8 @@
     "cluster": "Boston",
     "status": "part of Amazon",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Teradyne Robotics",
@@ -3482,7 +3686,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Symbotic",
@@ -3499,7 +3704,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "public, ~$25B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Oxipital AI",
@@ -3516,7 +3722,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "iRobot",
@@ -3533,7 +3740,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Berkshire Grey",
@@ -3550,7 +3758,8 @@
     "cluster": "Boston",
     "status": "part of private equity",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Vecna Robotics",
@@ -3567,7 +3776,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "autonomous forklifts"
   },
   {
     "name": "6 River Systems",
@@ -3584,7 +3794,8 @@
     "cluster": "Boston",
     "status": "part of Ocado",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ocado Intelligent Automation",
@@ -3601,7 +3812,8 @@
     "cluster": "",
     "status": "part of Ocado Group",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Vicarious Surgical",
@@ -3618,7 +3830,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Boost Robotics",
@@ -3635,7 +3848,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "~$500K pre-seed",
-    "lead_investor": "Y Combinator"
+    "lead_investor": "Y Combinator",
+    "service_lines": ""
   },
   {
     "name": "RightHand Robotics",
@@ -3652,7 +3866,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RISE Robotics",
@@ -3669,7 +3884,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Toyota Research Institute",
@@ -3686,7 +3902,8 @@
     "cluster": "Boston",
     "status": "part of Toyota",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Piaggio Fast Forward",
@@ -3703,7 +3920,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "GreenSight",
@@ -3720,7 +3938,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Sereact",
@@ -3737,7 +3956,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Pickle Robot",
@@ -3754,7 +3974,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Acumino",
@@ -3771,7 +3992,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "$11.7M seed",
-    "lead_investor": "Radar Ventures"
+    "lead_investor": "Radar Ventures",
+    "service_lines": ""
   },
   {
     "name": "Analog Devices",
@@ -3788,7 +4010,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Urbx",
@@ -3805,7 +4028,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Realtime Robotics",
@@ -3822,7 +4046,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Code Metal",
@@ -3839,7 +4064,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Sea Machines Robotics",
@@ -3856,7 +4082,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Humanoid",
@@ -3873,7 +4100,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Tennibot",
@@ -3890,7 +4118,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Tau Robotics",
@@ -3907,7 +4136,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "MathWorks",
@@ -3924,7 +4154,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "General Robotics",
@@ -3941,7 +4172,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Isaac Sim",
@@ -3958,7 +4190,8 @@
     "cluster": "Bay Area",
     "status": "part of NVIDIA",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Gazebo",
@@ -3975,7 +4208,8 @@
     "cluster": "",
     "status": "part of Open Robotics",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Drake",
@@ -3992,7 +4226,8 @@
     "cluster": "Boston",
     "status": "part of Toyota Research Institute",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Freedom Robotics",
@@ -4009,7 +4244,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "$6.6M",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Transitive Robotics",
@@ -4026,7 +4262,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "SVT Robotics",
@@ -4043,7 +4280,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$25M Series A",
-    "lead_investor": "Tiger Global"
+    "lead_investor": "Tiger Global",
+    "service_lines": ""
   },
   {
     "name": "SYNAOS",
@@ -4060,7 +4298,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "NAiSE",
@@ -4077,7 +4316,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "GreyOrange",
@@ -4094,7 +4334,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "BlueBotics",
@@ -4111,7 +4352,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Meili Robots",
@@ -4128,7 +4370,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "KINEXON",
@@ -4145,7 +4388,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "MOV.AI",
@@ -4162,7 +4406,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Open-RMF",
@@ -4179,7 +4424,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ottopia",
@@ -4196,7 +4442,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "DriveU.auto",
@@ -4213,7 +4460,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Kineo Finance",
@@ -4230,7 +4478,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Cenotian",
@@ -4247,7 +4496,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Miso Robotics",
@@ -4264,7 +4514,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "kitchen automation"
   },
   {
     "name": "Anduril",
@@ -4281,7 +4532,8 @@
     "cluster": "",
     "status": "active",
     "funding": "~$61B valuation",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Shield AI",
@@ -4298,7 +4550,8 @@
     "cluster": "",
     "status": "active",
     "funding": "valued ~$12.7B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Saronic",
@@ -4315,7 +4568,8 @@
     "cluster": "",
     "status": "active",
     "funding": "Series D at ~$9.25B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Forterra",
@@ -4332,7 +4586,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$238M Series C",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Overland AI",
@@ -4349,7 +4604,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Neros Technologies",
@@ -4366,7 +4622,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$250M Series C at ~$2.5B",
-    "lead_investor": "Sequoia and ASTF"
+    "lead_investor": "Sequoia and ASTF",
+    "service_lines": ""
   },
   {
     "name": "HavocAI",
@@ -4383,7 +4640,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$100M, ~$200M total",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Vatn Systems",
@@ -4400,7 +4658,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Blue Water Autonomy",
@@ -4417,7 +4676,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ARX Robotics",
@@ -4434,7 +4694,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Allen Control Systems",
@@ -4451,7 +4712,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "True Anomaly",
@@ -4468,7 +4730,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Varda",
@@ -4485,7 +4748,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Greypoint Industries",
@@ -4502,7 +4766,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ornadyne",
@@ -4519,7 +4784,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Edgerun",
@@ -4536,7 +4802,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Applied Intuition",
@@ -4553,7 +4820,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Wayve",
@@ -4570,7 +4838,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "VulcanForms",
@@ -4587,7 +4856,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bright Machines",
@@ -4604,7 +4874,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Auris Health",
@@ -4621,7 +4892,8 @@
     "cluster": "Bay Area",
     "status": "part of Johnson & Johnson",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Intuitive",
@@ -4638,7 +4910,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Capstan Medical",
@@ -4655,7 +4928,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Build AI",
@@ -4672,7 +4946,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Cortex AI",
@@ -4689,7 +4964,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "DeepReach",
@@ -4706,7 +4982,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Preload",
@@ -4723,7 +5000,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Robocurve",
@@ -4740,7 +5018,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Runtime",
@@ -4757,7 +5036,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Enact",
@@ -4774,7 +5054,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Moving Atoms",
@@ -4791,7 +5072,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Aktoria Robotics",
@@ -4808,7 +5090,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ember Robotics",
@@ -4825,7 +5108,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Autumn Labs",
@@ -4842,7 +5126,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Polymath Robotics",
@@ -4859,7 +5144,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Agency Tool Company",
@@ -4876,7 +5162,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Dreamscale Labs",
@@ -4893,7 +5180,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Hebbian Robotics",
@@ -4910,7 +5198,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Synapse Semiconductor",
@@ -4927,7 +5216,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Proception",
@@ -4944,7 +5234,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Silica",
@@ -4961,7 +5252,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Open Actuation",
@@ -4978,7 +5270,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Mass Magnetics",
@@ -4995,7 +5288,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Piggy Robotics",
@@ -5012,7 +5306,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Nori",
@@ -5029,7 +5324,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Charge Robotics",
@@ -5046,7 +5342,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "Series A",
-    "lead_investor": "Founders Fund, Energy Impact Partners and Lux"
+    "lead_investor": "Founders Fund, Energy Impact Partners and Lux",
+    "service_lines": "solar cleaning and installation"
   },
   {
     "name": "Libra Robotics",
@@ -5063,7 +5360,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "BotBuilt",
@@ -5080,7 +5378,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Pave Robotics",
@@ -5097,7 +5396,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Flywheel AI",
@@ -5114,7 +5414,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Teleo",
@@ -5131,7 +5432,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Shepherd Robotics",
@@ -5148,7 +5450,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Proprio Robotics",
@@ -5165,7 +5468,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Manifold",
@@ -5182,7 +5486,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "AutoPallet Robotics",
@@ -5199,7 +5504,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Theseus Robotics",
@@ -5216,7 +5522,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Odin Robotics",
@@ -5233,7 +5540,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Shiraz AI",
@@ -5250,7 +5558,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Mbodi AI",
@@ -5267,7 +5576,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Advanced Metal Research",
@@ -5284,7 +5594,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Industrial Next",
@@ -5301,7 +5612,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Atomic Industries",
@@ -5318,7 +5630,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Salem Robotics",
@@ -5335,7 +5648,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Rodeo Robotics",
@@ -5352,7 +5666,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Neuromorphic",
@@ -5369,7 +5684,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Primordiant",
@@ -5386,7 +5702,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Rhem Labs",
@@ -5403,7 +5720,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Deploy",
@@ -5420,7 +5738,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RoboShare",
@@ -5437,7 +5756,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "UBTech",
@@ -5454,7 +5774,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Fourier Intelligence",
@@ -5471,7 +5792,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Robot Era",
@@ -5488,7 +5810,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "XPeng Robotics",
@@ -5505,7 +5828,8 @@
     "cluster": "",
     "status": "part of XPeng",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Rainbow Robotics",
@@ -5522,7 +5846,8 @@
     "cluster": "",
     "status": "part of Samsung",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Kawasaki Robotics",
@@ -5539,7 +5864,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "DENSO Robotics",
@@ -5556,7 +5882,8 @@
     "cluster": "",
     "status": "part of DENSO",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Mitsubishi Electric",
@@ -5573,7 +5900,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Omron",
@@ -5590,7 +5918,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Doosan Robotics",
@@ -5607,7 +5936,8 @@
     "cluster": "",
     "status": "active",
     "funding": "KOSPI IPO, ~$318M at >$2B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Estun",
@@ -5624,7 +5954,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Siasun",
@@ -5641,7 +5972,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "JAKA",
@@ -5658,7 +5990,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Trossen Robotics",
@@ -5675,7 +6008,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Anvil Robotics",
@@ -5692,7 +6026,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$6.5M seed",
-    "lead_investor": "Matter Venture Partners and Humba Ventures"
+    "lead_investor": "Matter Venture Partners and Humba Ventures",
+    "service_lines": ""
   },
   {
     "name": "MiR",
@@ -5709,7 +6044,8 @@
     "cluster": "",
     "status": "part of Teradyne",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Harmonic Drive Systems",
@@ -5726,7 +6062,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Nabtesco",
@@ -5743,7 +6080,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Laifual",
@@ -5760,7 +6098,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Tuopu Group",
@@ -5777,7 +6116,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ZHAOWEI",
@@ -5794,7 +6134,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Robotiq",
@@ -5811,7 +6152,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "SCHUNK",
@@ -5828,7 +6170,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "OnRobot",
@@ -5845,7 +6188,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Hesai",
@@ -5862,7 +6206,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RoboSense",
@@ -5879,7 +6224,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Keyence",
@@ -5896,7 +6242,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Cognex",
@@ -5913,7 +6260,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "SICK AG",
@@ -5930,7 +6278,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Keli Sensing",
@@ -5947,7 +6296,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Paxini",
@@ -5964,7 +6314,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Geek+",
@@ -5981,7 +6332,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "warehouse AMRs"
   },
   {
     "name": "Hai Robotics",
@@ -5998,7 +6350,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Acieta",
@@ -6015,7 +6368,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "JR Automation",
@@ -6032,7 +6386,8 @@
     "cluster": "",
     "status": "part of Hitachi",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bastian Solutions",
@@ -6049,7 +6404,8 @@
     "cluster": "",
     "status": "part of Toyota",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Dematic",
@@ -6066,7 +6422,8 @@
     "cluster": "",
     "status": "part of KION",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Vanderlande",
@@ -6083,7 +6440,8 @@
     "cluster": "",
     "status": "part of Toyota",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Swisslog",
@@ -6100,7 +6458,8 @@
     "cluster": "",
     "status": "part of KUKA",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Honeywell Intelligrated",
@@ -6117,7 +6476,8 @@
     "cluster": "",
     "status": "part of Honeywell",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Applied Manufacturing Technologies",
@@ -6134,7 +6494,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ATS Corporation",
@@ -6151,7 +6512,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Robo Reliance",
@@ -6168,7 +6530,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "BOW Robotics",
@@ -6185,7 +6548,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "SafeWorld",
@@ -6202,7 +6566,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$12.2M seed",
-    "lead_investor": "Shine Capital and a16z Speedrun"
+    "lead_investor": "Shine Capital and a16z Speedrun",
+    "service_lines": ""
   },
   {
     "name": "TUV Rheinland",
@@ -6219,7 +6584,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "TUV SUD",
@@ -6236,7 +6602,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "SGS",
@@ -6253,7 +6620,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Automation Rangers",
@@ -6270,7 +6638,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Pacific Blue Engineering",
@@ -6287,7 +6656,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Inxpect",
@@ -6304,7 +6674,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Rockwell Automation",
@@ -6321,7 +6692,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Dexmate",
@@ -6338,7 +6710,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Coco Robotics",
@@ -6355,7 +6728,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$80M",
-    "lead_investor": "SNR, with Sam Altman as an angel"
+    "lead_investor": "SNR, with Sam Altman as an angel",
+    "service_lines": "sidewalk delivery"
   },
   {
     "name": "Project Prometheus",
@@ -6372,7 +6746,8 @@
     "cluster": "",
     "status": "active",
     "funding": "~$12B at $41B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Eccentric Machines",
@@ -6389,7 +6764,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Modal Motors",
@@ -6406,7 +6782,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Endiatx",
@@ -6423,7 +6800,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Purple Rhombus",
@@ -6440,7 +6818,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Helsing",
@@ -6457,7 +6836,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$1.8B Series E at ~$18B",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Alloy Robotics",
@@ -6474,7 +6854,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$8M seed at $80M",
-    "lead_investor": "Square Peg"
+    "lead_investor": "Square Peg",
+    "service_lines": ""
   },
   {
     "name": "Viam",
@@ -6491,7 +6872,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Nuro",
@@ -6508,7 +6890,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Kodiak AI",
@@ -6525,7 +6908,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Numurus",
@@ -6542,7 +6926,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Miru",
@@ -6559,7 +6944,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "THK",
@@ -6576,7 +6962,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "WITTENSTEIN",
@@ -6593,7 +6980,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Nidec Drive Technology",
@@ -6610,7 +6998,8 @@
     "cluster": "",
     "status": "part of Nidec",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ADVANCED Motion Controls",
@@ -6627,7 +7016,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Cone Drive",
@@ -6644,7 +7034,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Performance Motion Devices",
@@ -6661,7 +7052,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ElectroCraft",
@@ -6678,7 +7070,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Motus Labs",
@@ -6695,7 +7088,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bishop-Wisecarver",
@@ -6712,7 +7106,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Bimotal",
@@ -6729,7 +7124,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Festo",
@@ -6746,7 +7142,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Doodle Labs",
@@ -6763,7 +7160,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "WiBotic",
@@ -6780,7 +7178,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "VARTA",
@@ -6797,7 +7196,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RoboDock",
@@ -6814,7 +7214,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RGo Robotics",
@@ -6831,7 +7232,8 @@
     "cluster": "Boston",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "NVIDIA Jetson",
@@ -6848,7 +7250,8 @@
     "cluster": "",
     "status": "part of NVIDIA",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Hailo",
@@ -6865,7 +7268,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Qualcomm Robotics",
@@ -6882,7 +7286,8 @@
     "cluster": "",
     "status": "part of Qualcomm",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ambarella",
@@ -6899,7 +7304,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Axelera AI",
@@ -6916,7 +7322,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Apex.AI",
@@ -6933,7 +7340,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "ZettaScale",
@@ -6950,7 +7358,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "eProsima",
@@ -6967,7 +7376,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Adamo",
@@ -6984,7 +7394,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Motherboard Labs",
@@ -7001,7 +7412,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Sanctuary AI",
@@ -7018,7 +7430,8 @@
     "cluster": "",
     "status": "active",
     "funding": "~$148M total",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Fauna Robotics",
@@ -7035,7 +7448,8 @@
     "cluster": "",
     "status": "part of Amazon",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "DEEP Robotics",
@@ -7052,7 +7466,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$70M+ Series C",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Reflex Robotics",
@@ -7069,7 +7484,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Vay",
@@ -7086,7 +7502,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$185M total",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Fernride",
@@ -7103,7 +7520,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Human Archive",
@@ -7120,7 +7538,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Cogito Tech",
@@ -7137,7 +7556,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "SoftBank Robotics",
@@ -7154,7 +7574,8 @@
     "cluster": "",
     "status": "part of SoftBank Group",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "TechForce Robotics",
@@ -7171,7 +7592,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "NorBot",
@@ -7188,7 +7610,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Ricoh Service Advantage",
@@ -7205,7 +7628,8 @@
     "cluster": "",
     "status": "part of Ricoh",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Crickets Continuum",
@@ -7222,7 +7646,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Allied Universal Technology Services",
@@ -7239,7 +7664,8 @@
     "cluster": "",
     "status": "part of Allied Universal",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Trimble",
@@ -7256,7 +7682,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Motion Automation Intelligence",
@@ -7273,7 +7700,8 @@
     "cluster": "",
     "status": "part of Genuine Parts",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Applied Industrial Technologies",
@@ -7290,7 +7718,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RobotLAB",
@@ -7307,7 +7736,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Mitsubishi HC Capital America",
@@ -7324,7 +7754,8 @@
     "cluster": "",
     "status": "part of Mitsubishi HC Capital",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Konnex",
@@ -7341,7 +7772,8 @@
     "cluster": "",
     "status": "active",
     "funding": "$15M",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "RobotShop",
@@ -7358,7 +7790,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": ""
   },
   {
     "name": "Avidbots",
@@ -7375,7 +7808,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "floor care"
   },
   {
     "name": "Gausium",
@@ -7392,7 +7826,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "floor care"
   },
   {
     "name": "LionsBot",
@@ -7409,7 +7844,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "floor care"
   },
   {
     "name": "Brain Corp",
@@ -7426,7 +7862,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "floor care; inventory scanning"
   },
   {
     "name": "Tennant",
@@ -7443,7 +7880,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "floor care"
   },
   {
     "name": "Somatic",
@@ -7460,7 +7898,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "restroom cleaning"
   },
   {
     "name": "Cobalt Robotics",
@@ -7477,7 +7916,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "security patrol"
   },
   {
     "name": "Robotic Assistance Devices",
@@ -7494,7 +7934,8 @@
     "cluster": "",
     "status": "part of AITX",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "security patrol"
   },
   {
     "name": "Pudu Robotics",
@@ -7511,7 +7952,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "floor care; indoor delivery"
   },
   {
     "name": "Keenon Robotics",
@@ -7528,7 +7970,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "indoor delivery"
   },
   {
     "name": "Richtech Robotics",
@@ -7545,7 +7988,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "indoor delivery"
   },
   {
     "name": "Diligent Robotics",
@@ -7562,7 +8006,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "hospital logistics"
   },
   {
     "name": "Aethon",
@@ -7579,7 +8024,8 @@
     "cluster": "",
     "status": "part of ST Engineering",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "hospital logistics"
   },
   {
     "name": "Xenex",
@@ -7596,7 +8042,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "UV disinfection"
   },
   {
     "name": "UVD Robots",
@@ -7613,7 +8060,8 @@
     "cluster": "",
     "status": "part of Blue Ocean Robotics",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "UV disinfection"
   },
   {
     "name": "Zeitview",
@@ -7630,7 +8078,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "aerial inspection"
   },
   {
     "name": "Percepto",
@@ -7647,7 +8096,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "drone security and inspection"
   },
   {
     "name": "Asylon",
@@ -7664,7 +8114,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "drone security and inspection"
   },
   {
     "name": "Envirosight",
@@ -7681,7 +8132,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "sewer and pipe inspection"
   },
   {
     "name": "Carbon Robotics",
@@ -7698,7 +8150,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "field robotics"
   },
   {
     "name": "Lely",
@@ -7715,7 +8168,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "milking"
   },
   {
     "name": "DeLaval",
@@ -7732,7 +8186,8 @@
     "cluster": "",
     "status": "part of Tetra Laval",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "milking"
   },
   {
     "name": "Seegrid",
@@ -7749,7 +8204,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "autonomous forklifts"
   },
   {
     "name": "Third Wave Automation",
@@ -7766,7 +8222,8 @@
     "cluster": "Bay Area",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "autonomous forklifts"
   },
   {
     "name": "Dexory",
@@ -7783,7 +8240,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "inventory scanning"
   },
   {
     "name": "Ecoppia",
@@ -7800,7 +8258,8 @@
     "cluster": "",
     "status": "active",
     "funding": "",
-    "lead_investor": ""
+    "lead_investor": "",
+    "service_lines": "solar cleaning and installation"
   },
   {
     "name": "Machenta",
@@ -7817,6 +8276,241 @@
     "cluster": "",
     "status": "active",
     "funding": "$40M seed",
-    "lead_investor": "Creandum and USV"
+    "lead_investor": "Creandum and USV",
+    "service_lines": ""
+  },
+  {
+    "name": "Nilfisk",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Facilities, Retail & Security",
+    "domain": "nilfisk.com",
+    "hq": "Brøndby, DK",
+    "description": "Floor-cleaning machine maker whose autonomous scrubbers run Brain Corp's BrainOS; its first robots went to three of the world's largest facility-service providers.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "active",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "floor care"
+  },
+  {
+    "name": "Badger Technologies",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Facilities, Retail & Security",
+    "domain": "badger-technologies.com",
+    "hq": "US",
+    "description": "Shelf-scanning robots for grocery and hardware stores that flag out-of-stocks, pricing errors and floor hazards.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "part of Jabil",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "inventory scanning"
+  },
+  {
+    "name": "Zebra Robotics Automation",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Warehouse & Logistics",
+    "domain": "zebra.com",
+    "hq": "Lincolnshire, IL",
+    "description": "Autonomous mobile robots for warehouse picking and transport, built on Zebra's 2021 acquisition of Fetch Robotics.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "part of Zebra Technologies",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "warehouse AMRs"
+  },
+  {
+    "name": "OTTO Motors",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Warehouse & Logistics",
+    "domain": "ottomotors.com",
+    "hq": "Kitchener, ON",
+    "description": "Heavy-payload autonomous mobile robots that move materials around factories and warehouses.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "part of Rockwell Automation",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "warehouse AMRs"
+  },
+  {
+    "name": "Fox Robotics",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Warehouse & Logistics",
+    "domain": "foxrobotics.com",
+    "hq": "Austin, TX",
+    "description": "FoxBot autonomous forklifts that unload trailers; deployed at Walmart distribution centers.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "part of Symbotic",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "autonomous forklifts"
+  },
+  {
+    "name": "Husqvarna",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Agriculture & Landscaping",
+    "domain": "husqvarna.com",
+    "hq": "Stockholm, SE",
+    "description": "Outdoor power equipment maker selling Automower and CEORA robotic mowers, including large-area models for sports fields and commercial grounds, through dealers.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "active",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "mowing and grounds"
+  },
+  {
+    "name": "Meiko",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Food & Hospitality",
+    "domain": "meiko.info",
+    "hq": "Offenburg, DE",
+    "description": "Commercial dishwasher maker building automated dish rooms with Fizyr vision software and Yaskawa arms (announced 2025).",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "active",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "dishwashing"
+  },
+  {
+    "name": "Fizyr",
+    "tier": "Platform",
+    "bucket": "Perception & Sensing",
+    "domain": "fizyr.com",
+    "hq": "Delft, NL",
+    "description": "Vision software that tells robot arms how to grasp unknown, mixed items, used in parcel handling and in Meiko's automated dishwashing.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "platform",
+    "cluster": "",
+    "status": "active",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "dishwashing"
+  },
+  {
+    "name": "AMP Robotics",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Recycling & Waste",
+    "domain": "amprobotics.com",
+    "hq": "Louisville, CO",
+    "description": "AI sorting robots and fully automated recycling facilities that pick recyclables off conveyor lines.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "neo-integrator",
+    "cluster": "",
+    "status": "active",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "recycling sorting"
+  },
+  {
+    "name": "Glacier",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Recycling & Waste",
+    "domain": "endlessglacier.com",
+    "hq": "San Francisco, CA",
+    "description": "AI recycling-sorting robots placed in materials recovery facilities, including Recology; Amazon-backed.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "neo-integrator",
+    "cluster": "",
+    "status": "active",
+    "funding": "$16M Series A (2025)",
+    "lead_investor": "",
+    "service_lines": "recycling sorting"
+  },
+  {
+    "name": "HP SitePrint",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Construction",
+    "domain": "hp.com",
+    "hq": "Palo Alto, CA",
+    "description": "A robot that prints building layouts directly onto jobsite floors.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "component",
+    "cluster": "",
+    "status": "part of HP",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "construction layout"
+  },
+  {
+    "name": "Maximo",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Energy & Solar",
+    "domain": "aes.com",
+    "hq": "Arlington, VA",
+    "description": "Robots that install panels on utility-scale solar farms; a fleet of four completed 100 MW at AES's Bellefield complex in 2026.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "neo-integrator",
+    "cluster": "",
+    "status": "incubated by AES",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "solar cleaning and installation"
+  },
+  {
+    "name": "Terabase Energy",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Energy & Solar",
+    "domain": "terabase.energy",
+    "hq": "",
+    "description": "Terafab, an automated field factory that assembles and installs solar trackers and panels on utility-scale sites.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "neo-integrator",
+    "cluster": "",
+    "status": "active",
+    "funding": "$130M",
+    "lead_investor": "",
+    "service_lines": "solar cleaning and installation"
   }
 ]

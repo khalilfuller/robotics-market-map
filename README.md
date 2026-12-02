@@ -58,7 +58,8 @@ Layout knobs worth knowing:
 
 ## Data model
 
-`name, tier, bucket, domain, hq, description, source, notes, logo_file, logo_status, model, cluster, status, funding, lead_investor`
+`name, tier, bucket, domain, hq, description, source, notes, logo_file, logo_status, model, cluster, status, funding, lead_investor, service_lines`
+- `service_lines` — robotics service lines a company sells into (e.g. `floor care; inventory scanning`), searchable on the page.
 
 - `funding` / `lead_investor` — **only filled where a public source was found.**
   Blank means not researched or not public, never a guess. 60 of 399 are filled.
