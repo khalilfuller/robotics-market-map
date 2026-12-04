@@ -1,10 +1,15 @@
-# Where we left off — 2 Dec 2026
+# Where we left off — 4 Dec 2026
 
 **Live site:** https://khalilfuller.github.io/robotics-market-map/
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-471 companies on the map, 475 in `companies.csv`, 5 tiers, 40 categories.
+472 companies on the map, 476 in `companies.csv`, 5 tiers, 40 categories.
+
+## Weekly sweep 2026-12-04
+
+Added 1:
+- Palatial: Simulation
 
 ## 2 Dec 2026: edits
 
