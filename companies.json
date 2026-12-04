@@ -5076,6 +5076,24 @@
     "service_lines": ""
   },
   {
+    "name": "Palatial",
+    "tier": "Intelligence",
+    "bucket": "Simulation",
+    "domain": "palatial.cloud",
+    "hq": "New York, NY",
+    "description": "Generates sim-ready 3D assets and scenes for robot training, turning reference images and real-world data into articulated objects with geometry, materials, collision and physics properties. Runs a public library of assets validated in Isaac Sim.",
+    "source": "research",
+    "notes": "domain from its public asset library",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "platform",
+    "cluster": "",
+    "status": "active",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": ""
+  },
+  {
     "name": "Aktoria Robotics",
     "tier": "Platform",
     "bucket": "Fleet Ops & Remote Operations",
