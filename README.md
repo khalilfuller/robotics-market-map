@@ -1,5 +1,7 @@
 # Robotics & Physical AI Landscape
 
+> **What this is now:** this began as a market map made during fundraising. It has since become an internal tracker of robotics companies (vendors, peers and anyone worth knowing about), so coverage is broad and entries vary in depth.
+
 ## Build
 
 ```
