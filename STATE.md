@@ -4,7 +4,7 @@
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-471 companies on the map, 475 in `companies.csv`, 5 tiers, 40 categories.
+626 companies on the map, 630 in `companies.csv`, 5 tiers, 40 categories.
 
 ## 2 Dec 2026: edits
 
