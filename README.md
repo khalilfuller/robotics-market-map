@@ -25,7 +25,7 @@ filter by business model; search by name.
 
 | file | what it is |
 |---|---|
-| `companies.csv` | source of truth — 630 companies (626 on the map). Edit this. |
+| `companies.csv` | source of truth — 633 companies (629 on the map). Edit this. |
 | `build_map.py` | generator: design tokens + layout + ordering |
 | `index.html` | the public site, served by GitHub Pages (generated — don't hand-edit) |
 | `brand.md` | type, colour, corners, voice — the design source of truth |
@@ -89,7 +89,7 @@ Layout knobs worth knowing:
 
 ## Structure
 
-5 tiers, 40 buckets, 626 companies on the map (630 in the CSV; 4 held back as unverified).
+5 tiers, 40 buckets, 629 companies on the map (633 in the CSV; 4 held back as unverified).
 
 By cluster: 55 Bay Area, 37 Boston, 26 Zurich. 27 companies are owned by a larger company.
 
