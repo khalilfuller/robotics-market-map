@@ -1,5 +1,7 @@
 # Robotics & Physical AI Landscape
 
+> **What this is now:** this began as a market map made during fundraising. It has since become an internal tracker of robotics companies (vendors, peers and anyone worth knowing about), so coverage is broad and entries vary in depth.
+
 ## Build
 
 ```
@@ -23,7 +25,7 @@ filter by business model; search by name.
 
 | file | what it is |
 |---|---|
-| `companies.csv` | source of truth — 476 companies (472 on the map). Edit this. |
+| `companies.csv` | source of truth — 633 companies (629 on the map). Edit this. |
 | `build_map.py` | generator: design tokens + layout + ordering |
 | `index.html` | the public site, served by GitHub Pages (generated — don't hand-edit) |
 | `brand.md` | type, colour, corners, voice — the design source of truth |
@@ -87,7 +89,7 @@ Layout knobs worth knowing:
 
 ## Structure
 
-5 tiers, 40 buckets, 472 companies on the map (476 in the CSV; 4 held back as unverified).
+5 tiers, 40 buckets, 629 companies on the map (633 in the CSV; 4 held back as unverified).
 
 By cluster: 55 Bay Area, 37 Boston, 26 Zurich. 27 companies are owned by a larger company.
 

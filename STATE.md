@@ -4,12 +4,14 @@
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-472 companies on the map, 476 in `companies.csv`, 5 tiers, 40 categories.
+629 companies on the map, 633 in `companies.csv`, 5 tiers, 40 categories.
 
 ## Weekly sweep 2026-12-04
 
-Added 1:
+Added 3:
 - Palatial: Simulation
+- Bronti (robotrun.ai): Evaluation & Benchmarks, added on review
+- Reservoir Farms (reservoir.co): Agriculture & Landscaping, added on review
 
 ## 2 Dec 2026: edits
 

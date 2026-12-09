@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 ARTIFACT = "--artifact" in sys.argv   # emit a body-only page for claude.ai hosting
 TITLE = "Robotics & Physical AI Landscape"   # one line, one weight (brand.md)
 BYLINE   = "by Khalil Fuller & Claude"
-NOTE     = ""          # optional scope caveat under the byline
+NOTE     = "This began as a market map made during fundraising. It is now an internal tracker of robotics companies, so coverage is broad and entries vary in depth."          # optional scope caveat under the byline
 
 # Business-model classification (lab / neo-integrator / component / platform /
 # service) stays in companies.csv and in the page data. Flip this to True to
