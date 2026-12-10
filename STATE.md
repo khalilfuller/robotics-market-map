@@ -1,10 +1,15 @@
-# Where we left off — 4 Dec 2026
+# Where we left off — 9 Dec 2026
 
 **Live site:** https://khalilfuller.github.io/robotics-market-map/
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-629 companies on the map, 633 in `companies.csv`, 5 tiers, 40 categories.
+630 companies on the map, 634 in `companies.csv`, 5 tiers, 40 categories.
+
+## 9 Dec 2026: edits
+
+- Added Relay Robotics (relayrobotics.com): Food & Hospitality, hotel and hospital delivery robots (formerly Savioke)
+- Loki Robotics: domain corrected to lokirobotics.co (lokirobotics.com does not resolve)
 
 ## Weekly sweep 2026-12-04
 

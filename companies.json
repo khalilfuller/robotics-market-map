@@ -3585,7 +3585,7 @@
     "name": "Loki Robotics",
     "tier": "Vertical Robotics Companies",
     "bucket": "Facilities, Retail & Security",
-    "domain": "lokirobotics.com",
+    "domain": "lokirobotics.co",
     "hq": "Zurich, CH",
     "description": "Cleaning robots for commercial restrooms and kitchens - jobs with high turnover and chronic staffing problems. Zurich-based, $1.6M pre-seed led by byFounders.",
     "source": "ziegler-map",
@@ -11392,5 +11392,23 @@
     "funding": "",
     "lead_investor": "",
     "service_lines": ""
+  },
+  {
+    "name": "Relay Robotics",
+    "tier": "Vertical Robotics Companies",
+    "bucket": "Food & Hospitality",
+    "domain": "relayrobotics.com",
+    "hq": "San Jose, CA",
+    "description": "Relay, an autonomous delivery robot that rides elevators to bring items to hotel rooms and move supplies and medications through hospitals. Formerly Savioke; sold as a subscription with maintenance included.",
+    "source": "research",
+    "notes": "",
+    "logo_file": "",
+    "logo_status": "",
+    "model": "neo-integrator",
+    "cluster": "",
+    "status": "active",
+    "funding": "",
+    "lead_investor": "",
+    "service_lines": "indoor delivery; hospital logistics"
   }
 ]
