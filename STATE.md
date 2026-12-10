@@ -1,10 +1,20 @@
-# Where we left off — 9 Dec 2026
+# Where we left off — 10 Dec 2026
 
 **Live site:** https://khalilfuller.github.io/robotics-market-map/
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-630 companies on the map, 634 in `companies.csv`, 5 tiers, 40 categories.
+629 companies on the map, 633 in `companies.csv`, 5 tiers, 40 categories.
+
+## 10 Dec 2026: corrections from vendor research
+
+- Shut-down companies stay on the map: set `status` to `shut down` and the name shows a "shut down" tag. First one: Vicarious Surgical (dissolution approved July 2026)
+- Duplicate removed: Fourier Intelligence merged into Fourier (fftai.com)
+- Moved: Intuition.dev to Robot Operators & RaaS (subscription on partner arms); Theseus Robotics to Facilities, Retail & Security (grocery restocking); Re:Build Manufacturing to Contract Manufacturing
+- Ownership: RIVR (Amazon), Teleo (Havoc), Fernride (Quantum Systems), Franka Robotics (Agile Robots), DroneDeploy (Procore), iRobot (Picea Robotics), Zebra Robotics Automation (now Skild AI), Diligent Robotics (Serve Robotics), Berkshire Grey (SoftBank Group), KUKA (Midea), Waymo and Wing (Alphabet)
+- Domains corrected: Nimble Robotics, Teleo, Pave Robotics, Neros Technologies, Salem Robotics, Industrial Next, Maven Robotics, Origin, Nautica Technologies, Oso Robotics, AMP Robotics, Cobalt Robotics, Coco Robotics, Zipline, Percepto, Meiko, Maximo
+- Domains added: Asylon, FloMobility, Galaxea AI, Inetec, RoBIM Technologies, TechForce Robotics, UVD Robots; unconfirmed (`verify-domain`): Deploy, Libra Robotics, Manifold
+- Left for review: Somana, Lux Foods, SubVysion, Most Robotic, Rodeo Robotics, Azalea Robotics may sit in the wrong category; Oso Robotics may be Electric Sheep renamed; BotBuilt may have closed (one unconfirmed source); Scout AI's domain is for sale
 
 ## 9 Dec 2026: edits
 

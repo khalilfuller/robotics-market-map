@@ -242,6 +242,10 @@ li button {{ font-family:var(--mono); font-size:var(--name-size);
   padding:1px 0 1px 1.1em; text-indent:-1.1em; text-align:left; cursor:pointer;
   display:block; width:100%; overflow-wrap:normal; word-break:normal; }}
 .own {{ color:var(--accent); margin-left:2px; }}
+.shut {{ font-family:var(--mono); font-size:.72em; letter-spacing:.04em; text-transform:uppercase;
+  color:var(--ink-2); border:1px solid currentColor; border-radius:3px; padding:0 4px; margin-left:6px;
+  white-space:nowrap; vertical-align:1px; }}
+li.closed > button {{ color:var(--ink-2); }}
 li button:hover {{ color:var(--accent); }}
 li button:focus-visible {{ outline:2px solid var(--accent); outline-offset:2px; }}
 li.neo button::after {{ content:""; display:inline-block; width:5px; height:5px;
@@ -305,7 +309,7 @@ if SHOW_MODEL:
         out.append(f'<button class=f data-m="{key}" aria-pressed={pressed}>{label}</button>')
     out.append('</div>')
 out.append('<div class=hint><b>Click</b> a name for its blurb</div>'
-           '<div class=key><i>*</i> = owned by a larger company</div>')
+           '<div class=key><i>*</i> = owned by a larger company &middot; <span class=shut>shut down</span> = no longer operating</div>')
 if SHOW_MODEL:
     out.append('<div class=legend><i></i>Neo-integrator</div>')
 out.append('<div class=count id=count></div></div>')
@@ -313,14 +317,18 @@ out.append('<p class=empty id=empty hidden>No companies match that search. '
            'Try a category, a place or a keyword &mdash; <b>solar</b>, <b>teleop</b>, <b>zurich</b>.</p>')
 
 def li(r):
-    """One company: muted when it is owned by a larger company."""
+    """One company: muted when owned by a larger company, tagged when shut down."""
     classes = []
     if SHOW_MODEL and r.get("model") == "neo-integrator":
         classes.append("neo")
-    if r.get("status", "active") != "active":
+    status = r.get("status", "active")
+    if status == "shut down":
+        classes.append("closed")
+    elif status != "active":
         classes.append("owned")
     name = html.escape(r["name"])
-    mark = '<span class=own>*</span>' if "owned" in classes else ""
+    mark = ('<span class=shut>shut down</span>' if "closed" in classes
+            else '<span class=own>*</span>' if "owned" in classes else "")
     return (f'<li class="{" ".join(classes)}" data-m="{html.escape(r.get("model", ""))}" '
             f'data-n="{html.escape(r["name"].lower())}">'
             f'<button data-name="{name}">{name}{mark}</button></li>')
