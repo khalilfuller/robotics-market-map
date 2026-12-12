@@ -1,10 +1,22 @@
-# Where we left off — 10 Dec 2026
+# Where we left off — 11 Dec 2026
 
 **Live site:** https://khalilfuller.github.io/robotics-market-map/
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-629 companies on the map, 633 in `companies.csv`, 5 tiers, 40 categories.
+637 companies on the map, 641 in `companies.csv`, 5 tiers, 40 categories.
+
+## Weekly sweep 2026-12-11
+
+Added 8:
+- Foundation: Humanoids & Quadrupeds
+- PAL Robotics: Humanoids & Quadrupeds
+- VinMotion: Humanoids & Quadrupeds
+- HIVE Robots: Facilities, Retail & Security
+- Corridian: Defense & Aerospace
+- OLogic: Contract Manufacturing
+- Semio: Dev Tools & Middleware
+- Movas AI: Training Data & Demonstration
 
 ## 10 Dec 2026: corrections from vendor research
 
