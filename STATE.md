@@ -1,10 +1,17 @@
-# Where we left off — 11 Dec 2026
+# Where we left off — 18 Dec 2026
 
 **Live site:** https://khalilfuller.github.io/robotics-market-map/
 **Claude artifact:** https://claude.ai/artifact/DkB4hnUpUssNbfrmkYwjKS
 **Repo:** https://github.com/khalilfuller/robotics-market-map — **public**
 
-637 companies on the map, 641 in `companies.csv`, 5 tiers, 40 categories.
+640 companies on the map, 644 in `companies.csv`, 5 tiers, 40 categories.
+
+## Weekly sweep 2026-12-18
+
+Added 3:
+- XYZ Robotics: Warehouse & Logistics
+- wheel.me: Mobile Bases & AMRs
+- Nexus AMR: Robot Operators & RaaS
 
 ## Weekly sweep 2026-12-11
 
